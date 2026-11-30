@@ -1,14 +1,4 @@
-/* ==========================================================================
-   KOMA BENTO · style.css
-   1. Tokens (@import)
-   2. Base
-   3. Cabecera / stats
-   4. Grid de primer nivel: tres tableros
-   5. Grid anidado: celdas bento
-   6. Ajuste fino con container queries
-   7. Responsive: 700px
-   8. Movimiento reducido
-   ========================================================================== */
+
 
 @import url("variables.css");
 
